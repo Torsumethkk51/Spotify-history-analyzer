@@ -1,0 +1,17 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Caches & Personal Data (DO NOT PUSH)
+.media_cache/
+source/.media_cache/
+source/.local_itunes_cache.json
+tests/my_spotify_data/
+tests/my_spotify_data.zip
+
+# PyInstaller Build Artifacts (attach Seesongs.exe to GitHub Releases instead)
+build/
+dist/
+*.spec
